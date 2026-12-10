@@ -220,6 +220,13 @@ cases spanning the size range of a folder. The evaluation sets of the paper are 
 the organisers), the 50 public validation cases with complete labels, the 274 held-out training cases of
 `data/heldout_274.csv`, and the 172 lesion-free validation scans.
 
+## Trained weights
+
+Trained weights for the submitted FLARE 2026 model (main 3D nnU-Net and lung-nodule cascade) are available for
+non-commercial academic research on request under [LICENSE-MODEL-RESEARCH.md](LICENSE-MODEL-RESEARCH.md) (they are not
+hosted publicly). To request access, open a GitHub issue or contact `luca@nucleoresearch.com` with your affiliation,
+research purpose, and confirmation that you accept the license terms.
+
 ## Files in data/
 
 | file | content |
@@ -234,5 +241,6 @@ the organisers), the 50 public validation cases with complete labels, the 274 he
 ## License and citation
 
 Code: Apache-2.0 (see `LICENSE` and `NOTICE` for the nnU-Net, MONAI and surface-distance components this work builds
-on). Trained weights: CC BY-NC 4.0, non-commercial research use.
+on). Trained weights: research-only license (see [LICENSE-MODEL-RESEARCH.md](LICENSE-MODEL-RESEARCH.md)), available on
+request.
 If you use this code, please cite the paper above and the FLARE 2026 challenge.
